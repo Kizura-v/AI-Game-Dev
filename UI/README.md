@@ -31,3 +31,6 @@ Information hierarchy, action/focus graph, real view-model bindings, contrast/re
 
 ## Production workflow
 Research player goals → map journeys and task flows → define information hierarchy → wireframe → prototype → usability test → implement reusable widgets and authoritative state bindings → accessibility and regression review. Deliver journey maps, flow diagrams, component specifications, input/focus matrix, research evidence and prioritized usability findings.
+
+## Motion-language reference
+[UI Motion Vocabulary](Motion-Vocabulary.md) — studied terminology from Emil Kowalski's animation-vocabulary reference, with game-specific shared-element transitions, layout animation, state feedback, easing/spring restraint, interruption, accessibility and QA. Use this as the cross-project vocabulary; each game owns its detailed motion specification.

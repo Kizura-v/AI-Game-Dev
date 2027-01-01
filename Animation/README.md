@@ -28,3 +28,6 @@ Stable rig and socket contract, key poses, timing/contact chart, authored animat
 
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
+
+## UI motion and combat animation terminology
+For **UI interactions** (different from skeletal animation), use the cross-project [UI Motion Vocabulary](../UI/Motion-Vocabulary.md): shared-element/continuity transitions, origin-aware popovers, layout animation, easing, spring, stagger and reduced motion. For combat animation keep rig/blend/IK, anticipation/contact/recovery/follow-through and authoritative event timing contracts here. UI tween completion must not gate gameplay simulation.

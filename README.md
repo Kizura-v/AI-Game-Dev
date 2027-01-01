@@ -22,7 +22,7 @@ Canonical cross-project library of specialist agent training, research, technica
 - [Factory](Factory/README.md): optional automation and production systems.
 - [AI](AI/README.md): in-game AI and navigation.
 - [Technical](Technical/README.md): persistence, multiplayer, performance, testing and tools.
-- [UI/UX](UI/README.md): User Interface (UI), User Experience (UX), player research, interaction design, menus, accessibility and onboarding.
+- [UI/UX](UI/README.md): User Interface (UI), User Experience (UX), player research, interaction design, menus, accessibility, onboarding and [purposeful motion vocabulary](UI/Motion-Vocabulary.md).
 - [Audio](Audio/README.md): Music, SFX (Sound Effects), Voices, Ambience and implementation.
 - [Video](Video/README.md): Cutscenes, Trailers, Cinematics and Cameras.
 - [Pictures](Pictures/README.md): References, Icons, Screenshots, Concepts and licensing.
