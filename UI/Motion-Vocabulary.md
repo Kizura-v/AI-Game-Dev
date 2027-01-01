@@ -80,3 +80,19 @@ Prefer transform/opacity animation and stable layout; cap queued events and inte
 
 ## Sources and rights
 Emil Kowalski, [Animation Vocabulary](https://www.ui-skills.com/skills/emilkowalski/animation-vocabulary), UI Skills (visited 2027-01-01). This is a selective terminology reference with project-authored examples, NOT a verbatim copy or redistributed skill package. Related internal notes: [UI Technical](TECHNICAL.md), [Animation Technical](../Animation/TECHNICAL.md), [Game feel and impact](../Gameplay/TECHNICAL.md). For project-specific thresholds/motion, keep the locked implementation in the owning game repository.
+
+## Additional motion and performance terminology (2027-01-01)
+- **Mask reveal / line draw:** use a moving clipping boundary or expose a stroke along its path. Reserve for secondary disclosures or a meaningful map route.
+- **Overshoot:** travel past a target before settling. A small amount can clarify rare confirmation; it is not required for a spring or a fast UI.
+- **Count-up:** display a sequence of intermediate values before the final total. Distinct from the underlying resource update and from fixed-width digit alignment.
+- **Light sweep:** moving highlight for restricted high-value feedback, not an ambient effect on every card.
+- **Layout / paint / compositing:** respectively compute geometry, rasterize elements, and assemble rendered layers. A visual transform may avoid layout/paint in a suitable backend; confirm by profiling.
+- **Compositor-friendly animation:** animate properties that can reuse rendered layers. Prefer translations and opacity when appropriate; acceleration is backend-dependent, not guaranteed.
+- **Main-thread contention:** rendering or scripting work delays animation updates. Profile CPU (Central Processing Unit) and GPU (Graphics Processing Unit) time, not just the visible effect.
+- **Retargeting (UI motion):** redirect a running transition to the newest target using its currently displayed values; preserve velocity when supported. This differs from skeletal animation retargeting.
+- **Interruption test:** change or reverse the requested state before a transition ends, then verify continuity, final state, focus, hit testing and immediate command acceptance. Test rapid repeat/reversals and destruction/unmount; clear stale completion callbacks.
+- **Layer promotion:** selectively isolate a rendered layer where a backend allows it; unnecessary layers consume memory. Measure before adding them.
+
+For web UI, avoid animating unrelated properties through blanket transitions and diagnose layout, paint, main-thread work and layer memory separately. For native game widgets, use equivalent engine profiling (do not assume browser compositor rules apply to UMG or Godot). For cinematic and stylized effects, use [Motion graphics and animated scenes](../Video/Motion-Graphics.md).
+
+Additional sources: [Skills Dojo collection](https://skillsdojo.com/collections/ai-motion-vfx-3d-skills), [Motion Prompt](https://github.com/showheyohtaki/motion-prompt) and [Animation Performance](https://www.ui-skills.com/skills/emilkowalski/animation-performance) reviewed 2027-01-01. Interrupt UI was reviewed via the collection summary only. No skill installed or runtime benchmark performed.

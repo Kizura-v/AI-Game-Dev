@@ -33,5 +33,6 @@ Storyboard, shot list, frame/aspect target, camera track, timing/motion contract
 ## Cinematography and cinematic delivery
 - [Camera design, angles, lenses and movement](Camera.md)
 - [Cinematic production, capture and runtime playback](Cinematics.md)
+- [Motion graphics, cinematic transitions and animated scenes](Motion-Graphics.md)
 
 Prefer captured in-engine video for invariant noninteractive sequences when appropriate; retain real-time and hybrid options for dynamic content.
