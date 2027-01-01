@@ -809,3 +809,28 @@ See [performance planning](Technical/PerformancePlanning.md) & the [optimization
 
 ## UI motion — curated cross-disciplinary terms
 For full definitions, contrasts, implementation guidance and source attribution see [UI Motion Vocabulary](UI/Motion-Vocabulary.md). **Shared element transition** keeps a recognizable object visually continuous between regions. **Continuity transition** preserves state identity during change. **Origin-aware animation** relates an opening surface to its trigger. **Layout animation** settles position/size changes rather than snapping. **Crossfade** exchanges states through opacity. **Orchestration** coordinates multiple small transitions. **Stagger** sequences peers with slight delays. **Ease-out** favors fast-feeling direct feedback; **ease-in-out** suits relocation. **Spring** uses tension/damping/mass for deliberate rare emphasis. **Perceptual duration** limits time until motion appears finished. **Interruptible animation** permits state changes mid-transition. **Tabular numbers** avoid visual jitter. **Reduced motion** provides equivalent state information with less movement. **Purposeful animation** encodes causality and response, not decoration. Source: [Emil Kowalski's Animation Vocabulary](https://www.ui-skills.com/skills/emilkowalski/animation-vocabulary) (studied 2027-01-01).
+
+## Motion graphics, cinematic editing and animated scenes
+- **Burst** — short radial expansion of visual elements.
+- **Line draw / mask reveal** — progressively disclose a path or element through a moving boundary.
+- **Kinetic typography** — expressive movement and pacing of lettering.
+- **Overshoot** — briefly move beyond a target before settling.
+- **Squash and stretch** — change proportions to communicate elasticity or force.
+- **Motion trail / motion path** — visible trace of past movement / authored curve of travel.
+- **Ping-pong loop** — repeatedly play forward and backward.
+- **Light sweep** — move a highlight across a surface.
+- **Line boil** — deliberately vary drawn outlines across frames.
+- **Exploded view** — separate assembly components visually to show fit and structure.
+- **Whip pan** — rapid camera rotation, often to motivate an edit.
+- **Speed ramp / hyperlapse** — vary shot playback speed / time-compress a moving-camera shot.
+- **Match on action / shot handoff** — preserve movement across an edit / link adjacent shots with a visual cue.
+- **Smash cut / wipe / iris out** — contrasting abrupt edit / moving transition boundary / closing circular aperture.
+- **Absolute-time evaluation / scrubbing** — compute a visual state from timestamp / seek directly to a timestamp.
+- **Loop seam** — boundary between repetitions of an animation.
+- **Contact anchor** — designated point where parts or actors should meet.
+- **Diorama / animated vignette** — composed miniature scene, typically with a controlled view.
+- **Ordered dithering** — use a spatial threshold pattern to approximate tones.
+- **Compositor-friendly animation** — animate properties that can reuse rendered layers, dependent on backend.
+- **UI motion retargeting** — redirect an in-flight visual transition to the latest target state.
+
+Study [Motion graphics, cinematic transitions and animated scenes](Video/Motion-Graphics.md) for use cases, additional terminology, original source links and QA criteria. UI-specific performance and interruption terms extend [UI Motion Vocabulary](UI/Motion-Vocabulary.md). Source review 2027-01-01; no external skill or code required.
